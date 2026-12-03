@@ -1,0 +1,6 @@
+Este conjunto de datos proporciona información sobre las 100 mejores películas disponibles en Netflix a partir de abril de 2023. Los datos se recopilaron mediante la revisión manual del catálogo de películas de Netflix y la selección de las películas en función de su popularidad, aclamación de la crítica y calificaciones de los usuarios. El conjunto de datos contiene la siguiente información para cada película:
+
+Clasificación: La clasificación de la película (para indexación) Título: El nombre de la película Año: El año en que se estrenó la película Calificación de Rotten Tomatoes: La calificación de la película en Rotten Tomatoes Director: El nombre del director de la película Reparto: El nombre del reparto de la película Consenso de la crítica
+
+Este conjunto de datos es útil para cualquiera que desee explorar las mejores películas disponibles en Netflix o analizar tendencias en géneros cinematográficos, países de producción o calificaciones. También puede utilizarse para crear sistemas de recomendación personalizados según las preferencias del usuario. Los datos son adecuados para analistas de datos, científicos de datos, ingenieros de aprendizaje automático y cualquier persona interesada en la industria cinematográfica o el catálogo de contenido de Netflix.
+
